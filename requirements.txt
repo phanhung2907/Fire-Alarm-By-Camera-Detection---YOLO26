@@ -1,0 +1,14 @@
+# Runtime dependencies
+#
+# The versions below match the environment used to develop this project.
+# For an NVIDIA GPU build, install the matching PyTorch wheel first by
+# following https://pytorch.org/get-started/locally/, then run this file.
+
+torch==2.6.0
+torchvision==0.21.0
+ultralytics==8.4.82
+opencv-python==4.13.0.92
+numpy==2.4.4
+Pillow==12.2.0
+PyQt5==5.15.11
+tqdm==4.68.3
